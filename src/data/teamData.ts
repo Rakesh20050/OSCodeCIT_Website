@@ -125,7 +125,7 @@ export const departments: Department[] = [
     ----------------------------- */
 
     lead: {
-      name: "Durga Prajapati",
+      name: "Milind Kaithwas",
       role: "Technical Lead",
       image: "/images/team/technical-lead.jpg",
       backgroundImage:
@@ -141,9 +141,9 @@ export const departments: Department[] = [
         "App Development",
       ],
 
-      github: "https://github.com/durgaprajapati083",
-      linkedin: "https://www.linkedin.com/in/durga-prajapati-0692b1247",
-      instagram:"https://www.instagram.com/durgaprajapati067",
+      github: "https://github.com/mmkaithwas0609-eng",
+      linkedin: "https://www.linkedin.com/in/milind-kaithwas-059403326",
+      instagram:"https://www.instagram.com/mkaithwas_2006",
     },
 
     /* -----------------------------
@@ -151,15 +151,6 @@ export const departments: Department[] = [
     ----------------------------- */
 
     members: [
-       {
-        name: "Abhesh Mandal",
-        role: "Developer",
-        image:
-          "/images/team/members/technical-4.jpg",
-           github: "https://github.com/tdeflash12",
-  linkedin: "https://www.linkedin.com/in/abhesh-mandal-7a576a2b1",
-  instagram:"https://www.instagram.com/abheshmandal12/",
-      },
       {
         name: "Rakesh Kumar Shah",
         role: "Developer",
@@ -188,115 +179,63 @@ export const departments: Department[] = [
   linkedin: "https://www.linkedin.com/in/tejas-s-5237ba32b",
   instagram:"https://www.instagram.com/tejas_verse_27",
       },
-     
-      {
-        name: "Deeksha SK",
-        role: "Developer",
-        image:
-          "/images/team/members/technical-5.jpeg",
-              github: "https://github.com/deekshask30-dot",
-  linkedin: "https://www.linkedin.com/in/deeksha-sk-029a7138a",
-  instagram:"https://www.instagram.com/deeksha.sk_",
-      },
       {
         name: "Sharath",
         role: "Developer",
         image:
-          "/images/team/members/technical-6.jpeg",
+          "/images/team/members/technical-4.jpeg",
              github: "https://github.com/sharathswaroop-dev",
           linkedin: "http://www.linkedin.com/in/sharath-swaroop-m-179a9a379",
           instagram:"https://www.instagram.com/sharathswaroop_m?stkn=dmpmcWIxNm95ejZn"
       },
-    ],
-  },
-
-   /* =======================================================
-     R&D TEAM
-  ======================================================= */
-
-  {
-    name: "R&D TEAM",
-    shortName: "R&D",
-
-    accent: "green",
-
-    description:
-      "Explores emerging technologies, researches ideas, and experiments with innovative solutions.",
-
-    /* -----------------------------
-       R&D LEAD
-    ----------------------------- */
-
-    lead: {
-      name: "S Nishaanth",
-      role: "R&D Lead",
-      image: "/images/team/rnd-lead.jpeg",
-      backgroundImage:
-        "/images/team/backgrounds/rnd-bg.jpg",
-
-      description:
-        "Leads research and experimentation within OSCODE CIT, exploring emerging technologies and turning interesting ideas into practical solutions.",
-
-      skills: [
-        "Research",
-        "AI & ML",
-        "Innovation",
-        "Experimentation",
-      ],
-
-      github: "https://github.com/ZENON-28",
-      linkedin: "https://www.linkedin.com/in/s-nishaanth",
-      instagram:"https://www.instagram.com/zen0n_28"
-    },
-
-    /* -----------------------------
-       R&D TEAM MEMBERS
-       
-       Punith S is included here as
-       another R&D team member.
-    ----------------------------- */
-
-    members: [
-      
-      {
-        name: "Gnanesh M V",
-        role: "R&D Member",
-        image:
-          "/images/team/members/rd-1.jpg",
-         github: "https://github.com/Gnani66",
-      linkedin: "https://in.linkedin.com/in/gnanesh-mv",
-      instagram:"https://www.instagram.com/gnanesh_.66"
-      },
-
       {
         name: "Roshan Zameer Y A",
-        role: "R&D  Member",
+        role: "Developer",
         image:
-          "/images/team/members/rd-2.jpg",
+          "/images/team/members/technical-5.jpg",
          github: "https://github.com/rzoshan46-del",
       linkedin: "https://www.linkedin.com/in/roshan-zameer-652757381",
       instagram:"https://www.instagram.com/_.roshannnnn"
       },
       {
-        name: "Snigdha GL",
-        role: "R&D  Member",
+        name: "Gnanesh M V",
+        role: "Developer",
         image:
-          "/images/team/members/rd-3.jpg",
-         github: "https://github.com/aoiyuki0",
-      linkedin: "https://www.linkedin.com/in/snigdha-lohith-5b2547384/",
-      instagram:"https://www.instagram.com/__snigdha_0/"
+          "/images/team/members/technical-6.jpg",
+         github: "https://github.com/Gnani66",
+      linkedin: "https://in.linkedin.com/in/gnanesh-mv",
+      instagram:"https://www.instagram.com/gnanesh_.66"
       },
       {
-        name: "Soibam Erica Chanu",
-        role: "R&D  Member",
+        name: "Pruthviraj Bevinkatti",
+        role: "Developer",
         image:
-          "/images/team/members/rd-4.jpg",
-         github: "https://github.com/ericasoibam",
-      linkedin: "https://www.linkedin.com/in/erica-soibam-6b0595382",
-      instagram:"https://www.instagram.com/lun_essence__"
+          "/images/team/members/technical-7.png",
+         github: "https://github.com/pruthviraj-bev",
+      linkedin: "https://www.linkedin.com/in/pruthviraj-j-bevinakatti-95aa62253",
+      instagram:"https://www.instagram.com/pruthviraj18_bevinakatti"
+      },
+      {
+        name: "Prasanna B Bakale",
+        role: "Developer",
+        image:
+          "/images/team/members/technical-8.jpg",
+         github: "https://github.com/Prasanna09-bit",
+      linkedin: "https://www.linkedin.com/in/prasanna-bakale-824094389",
+      instagram:"https://www.instagram.com/prasanna.bakale"
+      },
+      {
+        name: "Akshat Sharma",
+        role: "Developer",
+        image:
+          "/images/team/members/technical-9.jpeg",
+         github: "https://github.com/idskg",
+      linkedin: "http://www.linkedin.com/in/akshat-sharma-a11234431",
+      instagram:"https://www.instagram.com/aks.e404"
       },
     ],
   },
+
    
   /* =======================================================
      EVENT TEAM
@@ -357,20 +296,38 @@ export const departments: Department[] = [
         name: "Jeevanya D",
         role: "Event team member",
         image:
-          "/images/team/members/event-2.JPG",
+          "/images/team/members/event-2.jpg",
           github:"https://github.com/Jeevanya19",
       linkedin:"https://www.linkedin.com/in/jeevanya-devaraj-648348381",
       instagram:"https://www.instagram.com/jeevanyaaa?stkn=YmxtOWhjMnZ0NDBs",
       },
 
       {
-        name: "Smruthi Shreehari",
+        name: "Spandana S",
         role: "Event team member",
         image:
           "/images/team/members/event-3.jpeg",
+          github:"https://github.com/spandana157",
+      linkedin:"https://www.linkedin.com/in/spandana-shankar-1b0200436",
+      instagram:"",
+      },
+      {
+        name: "Smruthi Shreehari",
+        role: "Event team member",
+        image:
+          "/images/team/members/event-4.jpeg",
           github:"https://github.com/smruthishreehari07",
-      linkedin:"www.linkedin.com/in/smruthishreehari",
-      instagram:"https://www.instagram.com/s.m.ruthi?stkn=emkyZW4wc2R2YXN2",
+      linkedin:"https://www.linkedin.com/in/smruthishreehari",
+      instagram:"https://www.instagram.com/s.m.ruthi?lqvp=emkyZW4wc2R2YXN2",
+      },
+      {
+        name: "Tushar Shirol",
+        role: "Event team member",
+        image:
+          "/images/team/members/event-5.jpg",
+          github:"",
+      linkedin:"https://www.linkedin.com/in/tushar-shirol-801374382",
+      instagram:"https://www.instagram.com/d_e_o_h",
       },
     ],
   },
@@ -414,21 +371,8 @@ export const departments: Department[] = [
       instagram:"https://www.instagram.com/lipika_shree28",
     },
 
-    /* -----------------------------
-       SOCIAL MEDIA MEMBERS
-    ----------------------------- */
 
-    members: [
-      {
-        name: "Saurab Yadav",
-        role: "Media Member",
-        image:
-          "/images/team/members/social-1.jpg",
-            github: "https://github.com/",
-      linkedin: "https://www.linkedin.com/",
-      instagram:"https://www.instagram.com/saurab14311/"
-      },
-
+    members: [ 
       {
         name: "Siddarth MD",
         role: "Media Member",
@@ -437,16 +381,6 @@ export const departments: Department[] = [
             github: "https://github.com/",
       linkedin: "https://www.linkedin.com/in/siddarth-m-d-067560382",
       instagram:"https://www.instagram.com/insomaniacx_md_007"
-      },
-
-      {
-        name: "Anubhab Ray",
-        role: "Media Member",
-        image:
-          "/images/team/members/social-3.jpg",
-            github: "https://github.com/",
-      linkedin: "https://www.linkedin.com/in/anubhab-ray-058126318/",
-      instagram:"https://www.instagram.com/_anubhabray"
       },
       {
         name: "Anshika Singh",
@@ -464,7 +398,7 @@ export const departments: Department[] = [
           "/images/team/members/design-2.jpg",
             github: "https://github.com/ShilpaT06",
       linkedin: "https://www.linkedin.com/in/shilpa-t-97b4a2333",
-      instagram:"https://www.instagram.com/shilpa_thimmaraju?igsh=MTZiM3czdWl2Z3d0cQ==",
+      instagram:"https://www.instagram.com/shilpa_thimmaraju",
       },
       {
         name: "Aadya ravikumar",
@@ -474,6 +408,24 @@ export const departments: Department[] = [
             github: "https://github.com/aadyaravi1309-wq",
       linkedin: "https://www.linkedin.com/in/aadya-ravikumar-44aa56388",
       instagram:"https://www.instagram.com/aady_2080",
+      },
+      {
+        name: "Shwetha G Subhedar",
+        role: "Design team Member",
+        image:
+          "/images/team/members/design-4.jpg",
+            github: "https://github.com/shwethasubhedar3-lab",
+      linkedin: "https://www.linkedin.com/in/shwetha-subhedar-6b765937a",
+      instagram:"https://www.instagram.com/shwetha_7890",
+      },
+      {
+        name: "Monal S",
+        role: "Design team Member",
+        image:
+          "/images/team/members/design-5.jpg",
+            github: "https://github.com/monals0427",
+      linkedin: "https://www.linkedin.com/in/monal-s-92403338b",
+      instagram:"https://www.instagram.com/mona1._.27",
       },
     ],
   },
